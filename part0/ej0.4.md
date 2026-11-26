@@ -1,4 +1,4 @@
-## Ejercicio 0.4: Diagrama de aplicación de una sola página
+## Ejercicio 0.4: Nueva nota
 
 ```mermaid
 
