@@ -7,13 +7,24 @@ const Header = (props) => {
   )
 }
 
+const Part = (props) => {
+  console.log(props)
+  return (
+    <>
+      <p> 
+        - {props.name}. Includes {props.exercises} exercises.
+      </p>
+    </>
+  )
+}
+
 const Content = (props) => {
   console.log(props)
   return (
     <>
-      <p>Part 1: {props.part1}. Includes {props.exercises1} exercises.</p>
-      <p>Part 2: {props.part2}. Includes {props.exercises2} exercises.</p>
-      <p>Part 3: {props.part3}. Includes {props.exercises3} exercises.</p>
+      <Part name={props.part1} exercises={props.exercises1}/>
+      <Part name={props.part2} exercises={props.exercises2}/>
+      <Part name={props.part3} exercises={props.exercises3}/>
     </>
   )
 }
