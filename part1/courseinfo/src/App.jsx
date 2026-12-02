@@ -2,7 +2,7 @@ const Header = (props) => {
   console.log(props)
   return (
     <>
-      <h1>Course: {props.courseName}</h1>
+      <h1>Course: {props.course}</h1>
     </>
   )
 }
@@ -12,9 +12,9 @@ const Part = (props) => {
   return (
     <>
       <p>
-      - {props.part.name}. Includes {props.part.exercises} exercises.
-    </p>
-      
+        - {props.part.name}. Includes {props.part.exercises} exercises.
+      </p>
+
     </>
   )
 }
@@ -40,32 +40,33 @@ const Total = (props) => {
 }
 
 const App = () => {
-  const courseName = 'Half Stack application development'
-
-  const parts = [
-    {
-      name: 'Fundamentals of React',
-      exercises: 10
-    },
-    {
-      name: 'Using props to pass data',
-      exercises: 7
-    },
-    {
-      name: 'State of a component',
-      exercises: 14
-    }
-  ]
+  const course = {
+    name: 'Half Stack application development',
+    parts: [
+      {
+        name: 'Fundamentals of React',
+        exercises: 10
+      },
+      {
+        name: 'Using props to pass data',
+        exercises: 7
+      },
+      {
+        name: 'State of a component',
+        exercises: 14
+      }
+    ]
+  }
 
   return (
-    
-    <div>
-      <Header courseName = {courseName}/>
-      
-      <Content parts = {parts} />
 
-      <Total parts= {parts} />
-     
+    <div>
+      <Header course={course.name} />
+
+      <Content parts={course.parts} />
+
+      <Total parts={course.parts} />
+
     </div>
   )
 }
