@@ -24,8 +24,8 @@ Los proyectos que se despliegan o usan CI/CD (backend de la agenda, blog list, e
 
 | Parte | Tema | Estado | Enlace |
 |-------|------|--------|--------|
-| 0 | Fundamentos de aplicaciones web | Pendiente | - |
-| 1 | Introducción a React | Pendiente | [part1](./part1) |
+| 0 | Fundamentos de aplicaciones web | Listo | - |
+| 1 | Introducción a React | Listo | [part1](./part1) |
 | 2 | Comunicación con el servidor | Pendiente | [part2](./part2) |
 | 3 | Programación de un servidor con Node y Express | Pendiente | repo aparte |
 | 4 | Pruebas de aplicaciones Express | Pendiente | repo aparte |
