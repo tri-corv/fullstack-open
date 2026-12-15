@@ -2,7 +2,10 @@ import { useState } from 'react'
 
 const StatisticLine = (props) => {
   return (
-    <p>{props.text} {props.value}</p>
+    <tr>
+      <td>{props.text}</td>
+      <td>{props.value}</td>
+    </tr>
   )
 }
 
@@ -32,12 +35,16 @@ const Statistics = (props) => {
   return (
     <>
       <h1>Statistics</h1>
-      <StatisticLine text="Good" value={props.good} />
-      <StatisticLine text="Neutral" value={props.neutral} />
-      <StatisticLine text="Bad" value={props.bad} />
-      <StatisticLine text="ALL" value={all} />
-      <StatisticLine text="AVERAGE" value={average} />
-      <StatisticLine text="POSITIVE" value={positive} />
+      <table>
+        <tbody>
+          <StatisticLine text="Good: " value={props.good} />
+          <StatisticLine text="Neutral: " value={props.neutral} />
+          <StatisticLine text="Bad: " value={props.bad} />
+          <StatisticLine text="ALL: " value={all} />
+          <StatisticLine text="AVERAGE: " value={average} />
+          <StatisticLine text="POSITIVE: " value={positive + ' %'} />
+        </tbody>
+      </table>
     </>
   )
 }
